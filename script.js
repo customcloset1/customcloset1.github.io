@@ -227,46 +227,30 @@ const TRENDING_PRODUCTS = [
       front:`${CL}/cc-first.png`
     }
   },
-  // 16 — Customized Tees Black
-  {
-    id:15, category:'customized', name:'Customized Tees – Black',
-    desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:699, original:1399, badge:'New', colors:['#1a1a1a'],
-    images:{
-      front:`${CL}/cust5.png`,
-      back:`${CL}/cust6.png`
-    }
-  },
-  // 17 — Customized Tees Black II
-  {
-    id:20, category:'customized', name:'Customized Tees – Black II',
-    desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:599, original:1199, badge:'New', colors:['#1a1a1a'],
-    images:{
-      front:`${CL}/customizedblack2front.png`,
-      back:`${CL}/customizedblack2back.png`
-    }
-  },
-  // 18 — Customized Tees White I
-  {
-    id:16, category:'customized', name:'Customized Tees – White I',
-    desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:699, original:1399, badge:'New', colors:['#ffffff'],
-    images:{
-      front:`${CL}/cust3.png`,
-      back:`${CL}/cust4.png`
-    }
-  },
-  // 19 — Customized Tees White II
-  {
-    id:17, category:'customized', name:'Customized Tees – White II',
-    desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:699, original:1399, badge:'New', colors:['#ffffff'],
-    images:{
-      front:`${CL}/cust1.png`,
-      back:`${CL}/cust2.png`
-    }
-  },
+  // CUSTOMIZED SECTION
+  { id:15, category:'customized', name:'CC Classic – Jet Black', desc:'Custom printed oversize tee', price:699, original:1399, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust5.png`, back:`${CL}/cust6.png` } },
+  { id:20, category:'customized', name:'CC Essential – Onyx', desc:'Custom printed oversize tee', price:599, original:1199, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/customizedblack2front.png`, back:`${CL}/customizedblack2back.png` } },
+  { id:16, category:'customized', name:'CC Classic – Chalk White', desc:'Custom printed oversize tee', price:699, original:1399, badge:'', colors:['#ffffff'], images:{ front:`${CL}/cust3.png`, back:`${CL}/cust4.png` } },
+  { id:17, category:'customized', name:'CC Essential – Pure White', desc:'Custom printed oversize tee', price:699, original:1399, badge:'', colors:['#ffffff'], images:{ front:`${CL}/cust1.png`, back:`${CL}/cust2.png` } },
+  { id:30, category:'customized', name:'CC Studio – Signature Drop', desc:'Custom printed oversize tee', price:1099, original:1999, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust7.png`, back:`${CL}/cust8.png` } },
+  { id:31, category:'customized', name:'CC Minimal – Sand Drift', desc:'Custom printed oversize tee', price:649, original:899, badge:'', colors:['#e8d5b7'], images:{ front:`${CL}/cust9.png`, back:`${CL}/cust10.png` } },
+  { id:32, category:'customized', name:'CC Street – Urban Core', desc:'Custom printed oversize tee', price:699, original:999, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust11.png`, back:`${CL}/cust12.png` } },
+  { id:33, category:'customized', name:'CC Raw – Dusty Canvas', desc:'Custom printed oversize tee', price:699, original:899, badge:'', colors:['#c2b280'], images:{ front:`${CL}/cust13.png`, back:`${CL}/cust14.png` } },
+  { id:34, category:'customized', name:'CC Craft – Ivory Touch', desc:'Custom printed oversize tee', price:749, original:1099, badge:'', colors:['#fffff0'], images:{ front:`${CL}/cust15.png`, back:`${CL}/cust16.png` } },
+  { id:35, category:'customized', name:'CC Basic – Ghost White', desc:'Custom printed oversize tee', price:649, original:799, badge:'', colors:['#f5f5f5'], images:{ front:`${CL}/cust17.png`, back:`${CL}/cust18.png` } },
+  { id:36, category:'customized', name:'CC Drop – Faded Slate', desc:'Custom printed oversize tee', price:599, original:649, badge:'', colors:['#708090'], images:{ front:`${CL}/cust20.png`, back:`${CL}/cust19.png` } },
+  { id:37, category:'customized', name:'CC Minimal – Ash Grey', desc:'Custom printed oversize tee', price:649, original:799, badge:'', colors:['#b2b2b2'], images:{ front:`${CL}/cust21.png`, back:`${CL}/cust22.png` } },
+  { id:38, category:'customized', name:'CC Studio – Midnight Stitch', desc:'Custom printed oversize tee', price:1099, original:1499, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust23.png`, back:`${CL}/cust24.png` } },
+  { id:39, category:'customized', name:'CC Basic – Soft Vanilla', desc:'Custom printed oversize tee', price:599, original:749, badge:'', colors:['#f3e5ab'], images:{ front:`${CL}/cust25.png`, back:`${CL}/cust26.png` } },
+  { id:40, category:'customized', name:'CC Premium – Obsidian', desc:'Custom printed oversize tee', price:1299, original:1899, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust27.png`, back:`${CL}/cust28.png` } },
+  { id:41, category:'customized', name:'CC Street – Bone White', desc:'Custom printed oversize tee', price:799, original:999, badge:'', colors:['#f9f6ee'], images:{ front:`${CL}/cust29.png`, back:`${CL}/cust30.png` } },
+  { id:42, category:'customized', name:'CC Raw – Warm Pebble', desc:'Custom printed oversize tee', price:849, original:1149, badge:'', colors:['#c8b89a'], images:{ front:`${CL}/cust31.png`, back:`${CL}/cust32.png` } },
+  { id:43, category:'customized', name:'CC Drop – Carbon Black', desc:'Custom printed oversize tee', price:499, original:649, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust33.png`, back:`${CL}/cust34.png` } },
+  { id:44, category:'customized', name:'CC Basic – Cloud White', desc:'Custom printed oversize tee', price:499, original:699, badge:'', colors:['#ffffff'], images:{ front:`${CL}/cust35.png`, back:`${CL}/cust36.png` } },
+  { id:45, category:'customized', name:'CC Craft – Rust Edition', desc:'Custom printed oversize tee', price:899, original:1399, badge:'', colors:['#8b4513'], images:{ front:`${CL}/cust37.png`, back:`${CL}/cust38.png` } },
+  { id:46, category:'customized', name:'CC Minimal – Oat Cream', desc:'Custom printed oversize tee', price:549, original:699, badge:'', colors:['#f5e6d3'], images:{ front:`${CL}/cust39.png`, back:`${CL}/cust40.png` } },
+  { id:47, category:'customized', name:'CC Essential – Smoke', desc:'Custom printed oversize tee', price:599, original:699, badge:'', colors:['#6b6b6b'], images:{ front:`${CL}/cust41.png`, back:`${CL}/cust42.png` } },
+  { id:48, category:'customized', name:'CC Street – Desert Tan', desc:'Custom printed oversize tee', price:649, original:949, badge:'', colors:['#c2956c'], images:{ front:`${CL}/cust43.png`, back:`${CL}/cust44.png` } },
 ];
 
 // ══ CART ══
@@ -323,7 +307,7 @@ function buildCard(p) {
   const discount=Math.round((1-p.price/p.original)*100);
   const badge=p.badge?`<div class="trend-badge ${p.badge==='New'?'new':p.badge==='Hot'?'hot':''}">${p.badge}</div>`:'';
   const src=p.images.front||'';
-  const stock=getStockLabel(p.id);
+  const stock=p.category==='customized'?null:getStockLabel(p.id);
   const stockHtml=stock?`<div style="font-size:11px;font-weight:600;color:${stock.color};margin-top:6px;letter-spacing:0.2px;">${stock.text}</div>`:'';
 
   return `
