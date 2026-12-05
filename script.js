@@ -12,7 +12,18 @@ const SIZE_CHARTS = {
 };
 
 const TRENDING_PRODUCTS = [
-  // 1 — Pune Souls
+  // 1 — MORTAL SERPENT
+  {
+    id:26, category:'oversize', name:'MORTAL SERPENT',
+    desc:'240 GSM, Drop Shoulder, French Terry Cotton',
+    price:599, original:899, badge:'New', colors:['#ffffff'],
+    images:{
+      front:`${CL}/new1.png`,
+      back:`${CL}/new2.png`,
+      both:`${CL}/new3.png`
+    }
+  },
+  // 2 — Pune Souls
   {
     id:24, category:'oversize', name:'Pune Souls',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
