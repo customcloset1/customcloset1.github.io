@@ -12,7 +12,18 @@ const SIZE_CHARTS = {
 };
 
 const TRENDING_PRODUCTS = [
-  // 1 — MORTAL SERPENT
+  // 1 — MAX: A LEGACY IN MOTION
+  {
+    id:27, category:'oversize', name:'MAX: A LEGACY IN MOTION',
+    desc:'240 GSM, Drop Shoulder, French Terry Cotton',
+    price:999, original:1499, badge:'Trending', colors:['#ffffff'],
+    images:{
+      front:`${CL}/max1.png`,
+      back:`${CL}/max2.png`,
+      both:`${CL}/max3.png`
+    }
+  },
+  // 2 — MORTAL SERPENT
   {
     id:26, category:'oversize', name:'MORTAL SERPENT',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
