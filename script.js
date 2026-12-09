@@ -12,11 +12,22 @@ const SIZE_CHARTS = {
 };
 
 const TRENDING_PRODUCTS = [
+  // 1 — Vice City Afterdark
+  {
+    id:49, category:'hoodie', name:'Vice City Afterdark – Oversized Embroidered Hoodie',
+    desc:'430 GSM, 100% Premium Cotton Hoodie',
+    price:2499, badge:'Trending', colors:['#1a1a1a'],
+    images:{
+      front:`${CL}/gta1.png`,
+      back:`${CL}/gta2.png`,
+      both:`${CL}/gta3.png`
+    }
+  },
   // 1 — MAX: A LEGACY IN MOTION
   {
     id:27, category:'oversize', name:'MAX: A LEGACY IN MOTION',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:999, original:1499, badge:'Trending', colors:['#ffffff'],
+    price:1049, badge:'Trending', colors:['#ffffff'],
     images:{
       front:`${CL}/max1.png`,
       back:`${CL}/max2.png`,
@@ -27,7 +38,7 @@ const TRENDING_PRODUCTS = [
   {
     id:26, category:'oversize', name:'MORTAL SERPENT',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:599, original:899, badge:'New', colors:['#ffffff'],
+    price:649, badge:'New', colors:['#ffffff'],
     images:{
       front:`${CL}/new1.png`,
       back:`${CL}/new2.png`,
@@ -38,7 +49,7 @@ const TRENDING_PRODUCTS = [
   {
     id:24, category:'oversize', name:'Pune Souls',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:599, original:1199, badge:'Trending', colors:['#1a1a1a'],
+    price:649, badge:'Trending', colors:['#1a1a1a'],
     images:{
       front:`${CL}/P1.png`,
       back:`${CL}/P2.png`,
@@ -49,7 +60,7 @@ const TRENDING_PRODUCTS = [
   {
     id:23, category:'tshirt', name:'DUNE DRIFTERS',
     desc:'240 GSM, Acid Wash T-Shirt',
-    price:699, original:1399, badge:'New', colors:['#9e9e9e','#8B6914'],
+    price:749, badge:'New', colors:['#9e9e9e','#8B6914'],
     images:{
       front:`${CL}/S1grey.png`,
       back:`${CL}/S2grey.png`,
@@ -60,7 +71,7 @@ const TRENDING_PRODUCTS = [
   {
     id:25, category:'hoodie', name:'Spirit of Flame',
     desc:'430 GSM, 100% Premium Cotton Hoodie',
-    price:1099, original:2198, badge:'', colors:['#1a1a1a'],
+    price:1149, badge:'', colors:['#1a1a1a'],
     images:{
       front:`${CL}/h1.png`,
       back:`${CL}/h2.png`,
@@ -71,7 +82,7 @@ const TRENDING_PRODUCTS = [
   {
     id:19, category:'tshirt', name:'R7 Unleashed',
     desc:'240 GSM, Acid Wash T-Shirt',
-    price:899, original:1599, badge:'Trending', colors:['#1a1a1a'],
+    price:949, badge:'Trending', colors:['#1a1a1a'],
     images:{
       front:`${CL}/ronaldo1.png`,
       back:`${CL}/ronaldo2.png`,
@@ -82,7 +93,7 @@ const TRENDING_PRODUCTS = [
   {
     id:18, category:'oversize', name:'Midnight Bloom',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:599, original:1199, badge:'New', colors:['#1a1a1a'],
+    price:649, badge:'New', colors:['#1a1a1a'],
     images:{
       front:`${CL}/cfirst.png`,
       back:`${CL}/csecond.png`,
@@ -93,7 +104,7 @@ const TRENDING_PRODUCTS = [
   {
     id:14, category:'hoodie', name:'Inner Rebel',
     desc:'430 GSM, 100% Premium Cotton Hoodie',
-    price:999, original:1999, badge:'Trending', colors:['#1a1a1a'],
+    price:1049, badge:'Trending', colors:['#1a1a1a'],
     images:{
       front:`${CL}/hoodie1.png`,
       back:`${CL}/hoodie2.png`,
@@ -104,7 +115,7 @@ const TRENDING_PRODUCTS = [
   {
     id:12, category:'oversize', name:'GT3 RS Apex',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:699, original:1399, badge:'New', colors:['#1a1a1a','#c0392b'],
+    price:749, badge:'New', colors:['#1a1a1a','#c0392b'],
     images:{
       front:`${CL}/porche1.png`,
       back:`${CL}/porche2.png`,
@@ -115,7 +126,7 @@ const TRENDING_PRODUCTS = [
   {
     id:13, category:'oversize', name:'MAUT MODE',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:599, original:1199, badge:'New', colors:['#ffffff'],
+    price:649, badge:'New', colors:['#ffffff'],
     images:{
       front:`${CL}/maut1.png`,
       back:`${CL}/maut2.png`,
@@ -126,7 +137,7 @@ const TRENDING_PRODUCTS = [
   {
     id:10, category:'oversize', name:'The King of Hell',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:599, original:1199, badge:'New', colors:['#1a1a1a'],
+    price:649, badge:'New', colors:['#1a1a1a'],
     images:{
       front:`${CL}/zoro-first.png`,
       back:`${CL}/zoro-second.png`,
@@ -137,7 +148,7 @@ const TRENDING_PRODUCTS = [
   {
     id:9, category:'oversize', name:'Grand Line Legacy',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:599, original:1199, badge:'New', colors:['#ffffff'],
+    price:649, badge:'New', colors:['#ffffff'],
     images:{
       front:`${CL}/onepiece-first.png`,
       back:`${CL}/onepiece-second.png`,
@@ -148,7 +159,7 @@ const TRENDING_PRODUCTS = [
   {
     id:8, category:'oversize', name:'The 1975 Original',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:499, original:999, badge:'New', colors:['#1e2a4a'],
+    price:549, badge:'New', colors:['#1e2a4a'],
     images:{
       front:`${CL}/new-first.png`,
       back:`${CL}/new-second.png`,
@@ -159,7 +170,7 @@ const TRENDING_PRODUCTS = [
   {
     id:5, category:'oversize', name:'Spider-Verse Legacy Tee – Black Edition',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:799, original:1599, badge:'Trending', colors:['#1a1a1a'],
+    price:849, badge:'Trending', colors:['#1a1a1a'],
     images:{
       front:`${CL}/spiderman-new-back.jpeg`,
       back:`${CL}/spiderman-new-front.jpeg`
@@ -169,7 +180,7 @@ const TRENDING_PRODUCTS = [
   {
     id:4, category:'oversize', name:'The Red Legacy',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:699, original:1399, badge:'Trending', colors:['#1a1a1a'],
+    price:749, badge:'Trending', colors:['#1a1a1a'],
     images:{
       front:`${CL}/lewis-front.png`,
       back:`${CL}/F1-3-back.jpg`,
@@ -180,7 +191,7 @@ const TRENDING_PRODUCTS = [
   {
     id:7, category:'oversize', name:'Modern Renaissance',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:499, original:999, badge:'New', colors:['#000000','#ffffff'],
+    price:549, badge:'New', colors:['#000000','#ffffff'],
     images:{
       front:`${CL}/Ren-first.png`
     }
@@ -189,7 +200,7 @@ const TRENDING_PRODUCTS = [
   {
     id:1, category:'oversize', name:'Legend in Red',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:599, original:1199, badge:'Trending', colors:['#1a1a1a'],
+    price:649, badge:'Trending', colors:['#1a1a1a'],
     images:{
       front:`${CL}/F1-1-front.jpg`,
       back:`${CL}/F1-1-back.jpg`,
@@ -200,7 +211,7 @@ const TRENDING_PRODUCTS = [
   {
     id:2, category:'oversize', name:'Colosseum Drop',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:599, original:1199, badge:'New', colors:['#ffffff'],
+    price:649, badge:'New', colors:['#ffffff'],
     images:{
       front:`${CL}/rome-front.jpeg`,
       back:`${CL}/rome-back.png`,
@@ -211,7 +222,7 @@ const TRENDING_PRODUCTS = [
   {
     id:3, category:'oversize', name:'The GOAT Edition',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:599, original:1199, badge:'Trending', colors:['#1a1a1a'],
+    price:649, badge:'Trending', colors:['#1a1a1a'],
     images:{
       front:`${CL}/F1-2-front.jpg`,
       back:`${CL}/F1-2-back.jpg`,
@@ -222,35 +233,35 @@ const TRENDING_PRODUCTS = [
   {
     id:11, category:'oversize', name:'The Brand: Rise',
     desc:'240 GSM, Drop Shoulder, French Terry Cotton',
-    price:499, original:999, badge:'New', colors:['#b3121c','#1e2a4a','#000000','#ffffff'],
+    price:549, badge:'New', colors:['#b3121c','#1e2a4a','#000000','#ffffff'],
     images:{
       front:`${CL}/cc-first.png`
     }
   },
   // CUSTOMIZED SECTION
-  { id:15, category:'customized', name:'Custom Drop #01', desc:'Custom printed oversize tee', price:699, original:1399, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust5.png`, back:`${CL}/cust6.png` } },
-  { id:20, category:'customized', name:'Custom Drop #02', desc:'Custom printed oversize tee', price:599, original:1199, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/customizedblack2front.png`, back:`${CL}/customizedblack2back.png` } },
-  { id:16, category:'customized', name:'Custom Drop #03', desc:'Custom printed oversize tee', price:699, original:1399, badge:'', colors:['#ffffff'], images:{ front:`${CL}/cust3.png`, back:`${CL}/cust4.png` } },
-  { id:17, category:'customized', name:'Custom Drop #04', desc:'Custom printed oversize tee', price:699, original:1399, badge:'', colors:['#ffffff'], images:{ front:`${CL}/cust1.png`, back:`${CL}/cust2.png` } },
-  { id:30, category:'customized', name:'Custom Drop #05', desc:'Custom printed oversize tee', price:1099, original:1999, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust7.png`, back:`${CL}/cust8.png` } },
-  { id:31, category:'customized', name:'Custom Drop #06', desc:'Custom printed oversize tee', price:649, original:899, badge:'', colors:['#e8d5b7'], images:{ front:`${CL}/cust9.png`, back:`${CL}/cust10.png` } },
-  { id:32, category:'customized', name:'Custom Drop #07', desc:'Custom printed oversize tee', price:699, original:999, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust11.png`, back:`${CL}/cust12.png` } },
-  { id:33, category:'customized', name:'Custom Drop #08', desc:'Custom printed oversize tee', price:699, original:899, badge:'', colors:['#c2b280'], images:{ front:`${CL}/cust13.png`, back:`${CL}/cust14.png` } },
-  { id:34, category:'customized', name:'Custom Drop #09', desc:'Custom printed oversize tee', price:749, original:1099, badge:'', colors:['#fffff0'], images:{ front:`${CL}/cust15.png`, back:`${CL}/cust16.png` } },
-  { id:35, category:'customized', name:'Custom Drop #10', desc:'Custom printed oversize tee', price:649, original:799, badge:'', colors:['#f5f5f5'], images:{ front:`${CL}/cust17.png`, back:`${CL}/cust18.png` } },
-  { id:36, category:'customized', name:'Custom Drop #11', desc:'Custom printed oversize tee', price:599, original:649, badge:'', colors:['#708090'], images:{ front:`${CL}/cust20.png`, back:`${CL}/cust19.png` } },
-  { id:37, category:'customized', name:'Custom Drop #12', desc:'Custom printed oversize tee', price:649, original:799, badge:'', colors:['#b2b2b2'], images:{ front:`${CL}/cust21.png`, back:`${CL}/cust22.png` } },
-  { id:38, category:'customized', name:'Custom Drop #13', desc:'Custom printed oversize tee', price:1099, original:1499, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust23.png`, back:`${CL}/cust24.png` } },
-  { id:39, category:'customized', name:'Custom Drop #14', desc:'Custom printed oversize tee', price:599, original:749, badge:'', colors:['#f3e5ab'], images:{ front:`${CL}/cust25.png`, back:`${CL}/cust26.png` } },
-  { id:40, category:'customized', name:'Custom Drop #15', desc:'Custom printed oversize tee', price:1299, original:1899, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust27.png`, back:`${CL}/cust28.png` } },
-  { id:41, category:'customized', name:'Custom Drop #16', desc:'Custom printed oversize tee', price:799, original:999, badge:'', colors:['#f9f6ee'], images:{ front:`${CL}/cust29.png`, back:`${CL}/cust30.png` } },
-  { id:42, category:'customized', name:'Custom Drop #17', desc:'Custom printed oversize tee', price:849, original:1149, badge:'', colors:['#c8b89a'], images:{ front:`${CL}/cust31.png`, back:`${CL}/cust32.png` } },
-  { id:43, category:'customized', name:'Custom Drop #18', desc:'Custom printed oversize tee', price:499, original:649, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust33.png`, back:`${CL}/cust34.png` } },
-  { id:44, category:'customized', name:'Custom Drop #19', desc:'Custom printed oversize tee', price:499, original:699, badge:'', colors:['#ffffff'], images:{ front:`${CL}/cust35.png`, back:`${CL}/cust36.png` } },
-  { id:45, category:'customized', name:'Custom Drop #20', desc:'Custom printed oversize tee', price:899, original:1399, badge:'', colors:['#8b4513'], images:{ front:`${CL}/cust37.png`, back:`${CL}/cust38.png` } },
-  { id:46, category:'customized', name:'Custom Drop #21', desc:'Custom printed oversize tee', price:549, original:699, badge:'', colors:['#f5e6d3'], images:{ front:`${CL}/cust39.png`, back:`${CL}/cust40.png` } },
-  { id:47, category:'customized', name:'Custom Drop #22', desc:'Custom printed oversize tee', price:599, original:699, badge:'', colors:['#6b6b6b'], images:{ front:`${CL}/cust41.png`, back:`${CL}/cust42.png` } },
-  { id:48, category:'customized', name:'Custom Drop #23', desc:'Custom printed oversize tee', price:649, original:949, badge:'', colors:['#c2956c'], images:{ front:`${CL}/cust43.png`, back:`${CL}/cust44.png` } },
+  { id:15, category:'customized', name:'Custom Drop #01', desc:'Custom printed oversize tee', price:749, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust5.png`, back:`${CL}/cust6.png` } },
+  { id:20, category:'customized', name:'Custom Drop #02', desc:'Custom printed oversize tee', price:649, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/customizedblack2front.png`, back:`${CL}/customizedblack2back.png` } },
+  { id:16, category:'customized', name:'Custom Drop #03', desc:'Custom printed oversize tee', price:749, badge:'', colors:['#ffffff'], images:{ front:`${CL}/cust3.png`, back:`${CL}/cust4.png` } },
+  { id:17, category:'customized', name:'Custom Drop #04', desc:'Custom printed oversize tee', price:749, badge:'', colors:['#ffffff'], images:{ front:`${CL}/cust1.png`, back:`${CL}/cust2.png` } },
+  { id:30, category:'customized', name:'Custom Drop #05', desc:'Custom printed oversize tee', price:1149, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust7.png`, back:`${CL}/cust8.png` } },
+  { id:31, category:'customized', name:'Custom Drop #06', desc:'Custom printed oversize tee', price:699, badge:'', colors:['#e8d5b7'], images:{ front:`${CL}/cust9.png`, back:`${CL}/cust10.png` } },
+  { id:32, category:'customized', name:'Custom Drop #07', desc:'Custom printed oversize tee', price:749, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust11.png`, back:`${CL}/cust12.png` } },
+  { id:33, category:'customized', name:'Custom Drop #08', desc:'Custom printed oversize tee', price:749, badge:'', colors:['#c2b280'], images:{ front:`${CL}/cust13.png`, back:`${CL}/cust14.png` } },
+  { id:34, category:'customized', name:'Custom Drop #09', desc:'Custom printed oversize tee', price:799, badge:'', colors:['#fffff0'], images:{ front:`${CL}/cust15.png`, back:`${CL}/cust16.png` } },
+  { id:35, category:'customized', name:'Custom Drop #10', desc:'Custom printed oversize tee', price:699, badge:'', colors:['#f5f5f5'], images:{ front:`${CL}/cust17.png`, back:`${CL}/cust18.png` } },
+  { id:36, category:'customized', name:'Custom Drop #11', desc:'Custom printed oversize tee', price:649, badge:'', colors:['#708090'], images:{ front:`${CL}/cust20.png`, back:`${CL}/cust19.png` } },
+  { id:37, category:'customized', name:'Custom Drop #12', desc:'Custom printed oversize tee', price:699, badge:'', colors:['#b2b2b2'], images:{ front:`${CL}/cust21.png`, back:`${CL}/cust22.png` } },
+  { id:38, category:'customized', name:'Custom Drop #13', desc:'Custom printed oversize tee', price:1149, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust23.png`, back:`${CL}/cust24.png` } },
+  { id:39, category:'customized', name:'Custom Drop #14', desc:'Custom printed oversize tee', price:649, badge:'', colors:['#f3e5ab'], images:{ front:`${CL}/cust25.png`, back:`${CL}/cust26.png` } },
+  { id:40, category:'customized', name:'Custom Drop #15', desc:'Custom printed oversize tee', price:1349, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust27.png`, back:`${CL}/cust28.png` } },
+  { id:41, category:'customized', name:'Custom Drop #16', desc:'Custom printed oversize tee', price:849, badge:'', colors:['#f9f6ee'], images:{ front:`${CL}/cust29.png`, back:`${CL}/cust30.png` } },
+  { id:42, category:'customized', name:'Custom Drop #17', desc:'Custom printed oversize tee', price:899, badge:'', colors:['#c8b89a'], images:{ front:`${CL}/cust31.png`, back:`${CL}/cust32.png` } },
+  { id:43, category:'customized', name:'Custom Drop #18', desc:'Custom printed oversize tee', price:549, badge:'', colors:['#1a1a1a'], images:{ front:`${CL}/cust33.png`, back:`${CL}/cust34.png` } },
+  { id:44, category:'customized', name:'Custom Drop #19', desc:'Custom printed oversize tee', price:549, badge:'', colors:['#ffffff'], images:{ front:`${CL}/cust35.png`, back:`${CL}/cust36.png` } },
+  { id:45, category:'customized', name:'Custom Drop #20', desc:'Custom printed oversize tee', price:949, badge:'', colors:['#8b4513'], images:{ front:`${CL}/cust37.png`, back:`${CL}/cust38.png` } },
+  { id:46, category:'customized', name:'Custom Drop #21', desc:'Custom printed oversize tee', price:599, badge:'', colors:['#f5e6d3'], images:{ front:`${CL}/cust39.png`, back:`${CL}/cust40.png` } },
+  { id:47, category:'customized', name:'Custom Drop #22', desc:'Custom printed oversize tee', price:649, badge:'', colors:['#6b6b6b'], images:{ front:`${CL}/cust41.png`, back:`${CL}/cust42.png` } },
+  { id:48, category:'customized', name:'Custom Drop #23', desc:'Custom printed oversize tee', price:699, badge:'', colors:['#c2956c'], images:{ front:`${CL}/cust43.png`, back:`${CL}/cust44.png` } },
 ];
 
 // ══ CART ══
@@ -265,7 +276,7 @@ function addToCart(product, size){
   const key=`${product.id}-${size}`;
   const existing=cart.find(i=>i.key===key);
   if(existing) existing.qty++;
-  else cart.push({key,id:product.id,name:product.name,category:product.category,size,price:product.price,original:product.original,img:product.images.front,color:product.colors[0]==='#ffffff'?'White':'Black',qty:1});
+  else cart.push({key,id:product.id,name:product.name,category:product.category,size,price:product.price,img:product.images.front,color:product.colors[0]==='#ffffff'?'White':'Black',qty:1});
   saveCart(cart);
   showCartToast(product.name,size);
 }
@@ -304,7 +315,6 @@ function getStockLabel(id){
 }
 
 function buildCard(p) {
-  const discount=Math.round((1-p.price/p.original)*100);
   const badge=p.badge?`<div class="trend-badge ${p.badge==='New'?'new':p.badge==='Hot'?'hot':''}">${p.badge}</div>`:'';
   const src=p.images.front||'';
   const stock=p.category==='customized'?null:getStockLabel(p.id);
@@ -324,8 +334,6 @@ function buildCard(p) {
       <h3 class="trend-name" style="margin-bottom:6px;">${p.name}</h3>
       <div class="trend-price-row" style="margin-bottom:0;">
         <span class="trend-price">₹${p.price.toLocaleString('en-IN')}</span>
-        <span class="trend-original">₹${p.original.toLocaleString('en-IN')}</span>
-        <span class="trend-discount">${discount}% off</span>
       </div>
       ${stockHtml}
     </div>
