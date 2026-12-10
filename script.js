@@ -12,6 +12,17 @@ const SIZE_CHARTS = {
 };
 
 const TRENDING_PRODUCTS = [
+  // 1 — Sweatshirts
+  {
+    id:50, category:'sweatshirt', name:'Sweatshirts',
+    desc:'370 GSM LUXE Cotton Sweatshirt',
+    price:799, badge:'New', colors:['#000000','#ffffff','#c0392b','#046307','#f4c20d','#14213d','#800000','#b497d6','#9e9e9e'],
+    images:{
+      front:`${CL}/swt1.png`,
+      back:`${CL}/swt1.png`,
+      both:`${CL}/swt1.png`
+    }
+  },
   // 1 — Vice City Afterdark
   {
     id:49, category:'hoodie', name:'Vice City Afterdark – Oversized Embroidered Hoodie',
