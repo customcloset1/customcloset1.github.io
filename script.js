@@ -15,7 +15,7 @@ const TRENDING_PRODUCTS = [
   // 1 — Vice City Afterdark
   {
     id:49, category:'hoodie', name:'Vice City Afterdark – Oversized Embroidered Hoodie',
-    desc:'430 GSM, 100% Premium Cotton Hoodie',
+    desc:'430 GSM, 100% LUXE Cotton Hoodie',
     price:2499, badge:'Trending', colors:['#1a1a1a'],
     images:{
       front:`${CL}/gta1.png`,
@@ -26,7 +26,7 @@ const TRENDING_PRODUCTS = [
   // 1 — MAX: A LEGACY IN MOTION
   {
     id:27, category:'oversize', name:'MAX: A LEGACY IN MOTION',
-    desc:'260 GSM, Drop Shoulder, Premium Cotton',
+    desc:'260 GSM, Drop Shoulder, LUXE Cotton',
     price:1049, badge:'Trending', colors:['#ffffff'],
     images:{
       front:`${CL}/max1.png`,
@@ -37,7 +37,7 @@ const TRENDING_PRODUCTS = [
   // 2 — MORTAL SERPENT
   {
     id:26, category:'oversize', name:'MORTAL SERPENT',
-    desc:'260 GSM, Drop Shoulder, Premium Cotton',
+    desc:'260 GSM, Drop Shoulder, LUXE Cotton',
     price:649, badge:'New', colors:['#ffffff'],
     images:{
       front:`${CL}/new1.png`,
@@ -48,7 +48,7 @@ const TRENDING_PRODUCTS = [
   // 2 — Pune Souls
   {
     id:24, category:'oversize', name:'Pune Souls',
-    desc:'260 GSM, Drop Shoulder, Premium Cotton',
+    desc:'260 GSM, Drop Shoulder, LUXE Cotton',
     price:649, badge:'Trending', colors:['#1a1a1a'],
     images:{
       front:`${CL}/P1.png`,
@@ -70,8 +70,8 @@ const TRENDING_PRODUCTS = [
   // 3 — Spirit of Flame
   {
     id:25, category:'hoodie', name:'Spirit of Flame',
-    desc:'430 GSM, 100% Premium Cotton Hoodie',
-    price:1149, badge:'', colors:['#1a1a1a'],
+    desc:'430 GSM, 100% LUXE Cotton Hoodie',
+    price:1499, badge:'', colors:['#1a1a1a'],
     images:{
       front:`${CL}/h1.png`,
       back:`${CL}/h2.png`,
@@ -92,7 +92,7 @@ const TRENDING_PRODUCTS = [
   // 2 — Midnight Bloom
   {
     id:18, category:'oversize', name:'Midnight Bloom',
-    desc:'260 GSM, Drop Shoulder, Premium Cotton',
+    desc:'260 GSM, Drop Shoulder, LUXE Cotton',
     price:649, badge:'New', colors:['#1a1a1a'],
     images:{
       front:`${CL}/cfirst.png`,
@@ -103,8 +103,8 @@ const TRENDING_PRODUCTS = [
   // 3 — Inner Rebel
   {
     id:14, category:'hoodie', name:'Inner Rebel',
-    desc:'430 GSM, 100% Premium Cotton Hoodie',
-    price:1049, badge:'Trending', colors:['#1a1a1a'],
+    desc:'430 GSM, 100% LUXE Cotton Hoodie',
+    price:1499, badge:'Trending', colors:['#1a1a1a'],
     images:{
       front:`${CL}/hoodie1.png`,
       back:`${CL}/hoodie2.png`,
@@ -114,7 +114,7 @@ const TRENDING_PRODUCTS = [
   // 4 — GT3 RS Apex
   {
     id:12, category:'oversize', name:'GT3 RS Apex',
-    desc:'260 GSM, Drop Shoulder, Premium Cotton',
+    desc:'260 GSM, Drop Shoulder, LUXE Cotton',
     price:749, badge:'New', colors:['#1a1a1a','#c0392b'],
     images:{
       front:`${CL}/porche1.png`,
@@ -125,7 +125,7 @@ const TRENDING_PRODUCTS = [
   // 5 — MAUT MODE
   {
     id:13, category:'oversize', name:'MAUT MODE',
-    desc:'260 GSM, Drop Shoulder, Premium Cotton',
+    desc:'260 GSM, Drop Shoulder, LUXE Cotton',
     price:649, badge:'New', colors:['#ffffff'],
     images:{
       front:`${CL}/maut1.png`,
@@ -136,7 +136,7 @@ const TRENDING_PRODUCTS = [
   // 6 — The King of Hell
   {
     id:10, category:'oversize', name:'The King of Hell',
-    desc:'260 GSM, Drop Shoulder, Premium Cotton',
+    desc:'260 GSM, Drop Shoulder, LUXE Cotton',
     price:649, badge:'New', colors:['#1a1a1a'],
     images:{
       front:`${CL}/zoro-first.png`,
@@ -147,7 +147,7 @@ const TRENDING_PRODUCTS = [
   // 7 — Grand Line Legacy
   {
     id:9, category:'oversize', name:'Grand Line Legacy',
-    desc:'260 GSM, Drop Shoulder, Premium Cotton',
+    desc:'260 GSM, Drop Shoulder, LUXE Cotton',
     price:649, badge:'New', colors:['#ffffff'],
     images:{
       front:`${CL}/onepiece-first.png`,
@@ -158,7 +158,7 @@ const TRENDING_PRODUCTS = [
   // 8 — The 1975 Original
   {
     id:8, category:'oversize', name:'The 1975 Original',
-    desc:'260 GSM, Drop Shoulder, Premium Cotton',
+    desc:'260 GSM, Drop Shoulder, LUXE Cotton',
     price:549, badge:'New', colors:['#1e2a4a'],
     images:{
       front:`${CL}/new-first.png`,
@@ -169,7 +169,7 @@ const TRENDING_PRODUCTS = [
   // 9 — Spider-Verse
   {
     id:5, category:'oversize', name:'Spider-Verse Legacy Tee – Black Edition',
-    desc:'260 GSM, Drop Shoulder, Premium Cotton',
+    desc:'260 GSM, Drop Shoulder, LUXE Cotton',
     price:849, badge:'Trending', colors:['#1a1a1a'],
     images:{
       front:`${CL}/spiderman-new-back.jpeg`,
@@ -179,7 +179,7 @@ const TRENDING_PRODUCTS = [
   // 10 — The Red Legacy
   {
     id:4, category:'oversize', name:'The Red Legacy',
-    desc:'260 GSM, Drop Shoulder, Premium Cotton',
+    desc:'260 GSM, Drop Shoulder, LUXE Cotton',
     price:749, badge:'Trending', colors:['#1a1a1a'],
     images:{
       front:`${CL}/lewis-front.png`,
@@ -190,7 +190,7 @@ const TRENDING_PRODUCTS = [
   // 11 — Modern Renaissance
   {
     id:7, category:'oversize', name:'Modern Renaissance',
-    desc:'260 GSM, Drop Shoulder, Premium Cotton',
+    desc:'260 GSM, Drop Shoulder, LUXE Cotton',
     price:549, badge:'New', colors:['#000000','#ffffff'],
     images:{
       front:`${CL}/Ren-first.png`
@@ -199,7 +199,7 @@ const TRENDING_PRODUCTS = [
   // 12 — Legend in Red
   {
     id:1, category:'oversize', name:'Legend in Red',
-    desc:'260 GSM, Drop Shoulder, Premium Cotton',
+    desc:'260 GSM, Drop Shoulder, LUXE Cotton',
     price:649, badge:'Trending', colors:['#1a1a1a'],
     images:{
       front:`${CL}/F1-1-front.jpg`,
@@ -210,7 +210,7 @@ const TRENDING_PRODUCTS = [
   // 13 — Colosseum Drop
   {
     id:2, category:'oversize', name:'Colosseum Drop',
-    desc:'260 GSM, Drop Shoulder, Premium Cotton',
+    desc:'260 GSM, Drop Shoulder, LUXE Cotton',
     price:649, badge:'New', colors:['#ffffff'],
     images:{
       front:`${CL}/rome-front.jpeg`,
@@ -221,7 +221,7 @@ const TRENDING_PRODUCTS = [
   // 14 — The GOAT Edition
   {
     id:3, category:'oversize', name:'The GOAT Edition',
-    desc:'260 GSM, Drop Shoulder, Premium Cotton',
+    desc:'260 GSM, Drop Shoulder, LUXE Cotton',
     price:649, badge:'Trending', colors:['#1a1a1a'],
     images:{
       front:`${CL}/F1-2-front.jpg`,
@@ -232,7 +232,7 @@ const TRENDING_PRODUCTS = [
   // 15 — The Brand: Rise
   {
     id:11, category:'oversize', name:'The Brand: Rise',
-    desc:'260 GSM, Drop Shoulder, Premium Cotton',
+    desc:'260 GSM, Drop Shoulder, LUXE Cotton',
     price:549, badge:'New', colors:['#b3121c','#1e2a4a','#000000','#ffffff'],
     images:{
       front:`${CL}/cc-first.png`
